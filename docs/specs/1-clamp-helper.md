@@ -45,10 +45,10 @@ None — pure helper, no user-observable surface and this repo has no telemetry 
 ## Verification
 | AC | Test | Status |
 |---|---|---|
-| AC1 | planned | planned |
-| AC2 | planned | planned |
-| AC3 | planned | planned |
-| AC4 | planned | planned |
+| AC1 | src/__tests__/math.test.js: "AC1: returns x unchanged when inside [min, max]" | passing |
+| AC2 | src/__tests__/math.test.js: "AC2: returns min when x is below min", "AC2: returns max when x is above max" | passing |
+| AC3 | src/__tests__/math.test.js: "AC3: throws RangeError when min > max" | passing |
+| AC4 | src/__tests__/math.test.js: "AC4: throws TypeError for non-finite or non-number arguments" | passing |
 
 ## Links
 - Issue: #1
