@@ -29,6 +29,10 @@ describe('clamp', () => {
         expect(() => clamp('5', 0, 10)).toThrow(msg);
         expect(() => clamp(1, undefined, 10)).toThrow(msg);
     });
+
+    it('checks argument types before the min > max range', () => {
+        expect(() => clamp(NaN, 10, 0)).toThrow(TypeError);
+    });
 });
 
 describe('add', () => {

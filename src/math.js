@@ -20,7 +20,7 @@ function add(a, b) {
  * @throws {RangeError} if min > max
  */
 function clamp(x, min, max) {
-    if (![x, min, max].every((n) => typeof n === 'number' && Number.isFinite(n))) {
+    if (![x, min, max].every((n) => Number.isFinite(n))) {
         throw new TypeError('x, min and max must be finite numbers');
     }
     if (min > max) {

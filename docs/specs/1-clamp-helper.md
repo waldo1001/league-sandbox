@@ -4,7 +4,7 @@ issue: 1
 status: implemented
 created: 2026-10-05
 approved: 2026-10-05
-plans: [docs/plans/clamp-helper.md]
+plans: [docs/plans/done/clamp-helper.md]
 ---
 
 # Spec: Add a `clamp(x, min, max)` helper to `src/math.js`
@@ -52,5 +52,5 @@ None — pure helper, no user-observable surface and this repo has no telemetry 
 
 ## Links
 - Issue: #1
-- Plan(s): docs/plans/clamp-helper.md
+- Plan(s): docs/plans/done/clamp-helper.md
 - PR(s): none yet
