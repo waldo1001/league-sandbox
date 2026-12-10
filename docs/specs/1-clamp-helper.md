@@ -45,10 +45,10 @@ None — pure helper, no user-observable surface and this repo has no telemetry 
 ## Verification
 | AC | Test | Status |
 |---|---|---|
-| AC1 | planned | planned |
-| AC2 | planned | planned |
-| AC3 | planned | planned |
-| AC4 | planned | planned |
+| AC1 | src/__tests__/math.test.js: "clamp AC1: returns x unchanged when inside the range" | verified |
+| AC2 | src/__tests__/math.test.js: "clamp AC2: returns min below and max above the range" | verified |
+| AC3 | src/__tests__/math.test.js: "clamp AC3: throws RangeError when min > max" | verified |
+| AC4 | src/__tests__/math.test.js: "clamp AC4: throws TypeError for non-finite or non-number arguments" | verified |
 
 ## Links
 - Issue: #1
