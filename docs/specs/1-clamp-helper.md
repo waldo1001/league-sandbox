@@ -1,10 +1,10 @@
 ---
 spec: 1-clamp-helper
 issue: 1
-status: approved
+status: implemented
 created: 2026-10-05
 approved: 2026-10-05
-plans: []
+plans: [docs/plans/clamp-helper.md]
 ---
 
 # Spec: Add a `clamp(x, min, max)` helper to `src/math.js`

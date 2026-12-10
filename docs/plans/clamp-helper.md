@@ -1,6 +1,6 @@
 ---
 topic: clamp-helper
-status: approved
+status: done
 created: 2026-12-10
 spec: docs/specs/1-clamp-helper.md
 ---
