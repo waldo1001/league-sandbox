@@ -1,10 +1,10 @@
 ---
 spec: 1-clamp-helper
 issue: 1
-status: approved
+status: implemented
 created: 2026-10-05
 approved: 2026-10-05
-plans: []
+plans: [docs/plans/done/clamp-helper.md]
 ---
 
 # Spec: Add a `clamp(x, min, max)` helper to `src/math.js`
@@ -45,12 +45,12 @@ None — pure helper, no user-observable surface and this repo has no telemetry 
 ## Verification
 | AC | Test | Status |
 |---|---|---|
-| AC1 | planned | planned |
-| AC2 | planned | planned |
-| AC3 | planned | planned |
-| AC4 | planned | planned |
+| AC1 | src/__tests__/math.test.js: "clamp AC1: returns x unchanged when inside the range" | verified |
+| AC2 | src/__tests__/math.test.js: "clamp AC2: returns min below and max above the range" | verified |
+| AC3 | src/__tests__/math.test.js: "clamp AC3: throws RangeError when min > max" | verified |
+| AC4 | src/__tests__/math.test.js: "clamp AC4: throws TypeError for non-finite or non-number arguments" | verified |
 
 ## Links
 - Issue: #1
-- Plan(s): docs/plans/clamp-helper.md
+- Plan(s): docs/plans/done/clamp-helper.md
 - PR(s): none yet
